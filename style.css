@@ -66,6 +66,23 @@ textarea {
     box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
 }
 
+/* FIXED HEADER */
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  
+}
+body {
+    padding-top: 5px;
+}
+
 .navbar {
     min-height: 85px;
     display: flex;
@@ -165,6 +182,42 @@ textarea {
     color: var(--white);
 }
 
+/* Hero company name */
+.hero-company-name {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    line-height: 1;
+    margin-bottom: 20px;
+}
+
+.hero-company-name .nunama {
+    font-size: 65px;
+    font-weight: 900;
+    color: white;
+    letter-spacing: 2px;
+}
+
+.hero-company-name .construction {
+    font-size: 35px;
+    font-weight: 200;
+    color: white;
+    letter-spacing: 4px;
+    margin-top: 0.01px;
+    font-family: 'Goudy Old Style', serif;
+}
+
+/* Mobile size */
+@media (max-width: 768px) {
+    .hero-company-name .nunama {
+        font-size: 42px;
+    }
+
+    .hero-company-name .construction {
+        font-size: 18px;
+    }
+}
+
 .hero-overlay {
     position: absolute;
     inset: 0;
@@ -194,6 +247,7 @@ textarea {
     font-weight: 800;
     line-height: 1.15;
     margin-bottom: 25px;
+    
 }
 
 .hero h1 span {
@@ -886,4 +940,16 @@ textarea {
         grid-template-columns: 1fr;
     }
 
+}
+/* Contact details normal appearance */
+.contact a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+/* Orange hover effect */
+.contact a:hover {
+    color: #F07828;
+    cursor: pointer;
 }
